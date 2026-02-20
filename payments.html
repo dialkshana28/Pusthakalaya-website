@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payments & Bank Details - Pusthakalaya</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ <link rel="icon" href="https://i.postimg.cc/8PHF4Qp0/cropped-circle-image-3.png" type="image/png">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="https://i.ibb.co/Vp9bGVBT/cropped-circle-image-3.png" alt="Pusthakalaya">
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="premium.html">Premium</a>
+          <a href="request.html">Request PDF</a>
+          <a href="lookup.html">Lookup</a>
+          <a href="payments.html" class="active">Payments</a>
+          <a href="feedbacks.html">Feedback</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="payment-section">
+      <h2>Payment Instructions</h2>
+      
+      <div class="steps-container">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Select Plan</h3>
+          <p>Choose your preferred premium plan on our Premium page.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Make Payment</h3>
+          <p>Transfer payment via bank transfer to our account below. Send slip to Admin and take your Premium ID.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Submit Details</h3>
+          <p>Complete the activation form with your payment details.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h3>Get Activated</h3>
+          <p>Copy command and send it to Pusthakalaya Bot</p>
+        </div>
+      </div>
+
+      <div class="bank-details">
+        <h3><i class="fas fa-university"></i> Bank Transfer Details</h3>
+        
+        <div class="bank-field">
+          <div class="field-label">
+            <i class="fas fa-university"></i>
+            <span>Bank:</span>
+          </div>
+          <div class="field-value">Peoples Bank</div>
+        </div>
+
+        <div class="bank-field">
+          <div class="field-label">
+            <i class="fas fa-credit-card"></i>
+            <span>Account Number:</span>
+          </div>
+          <div class="field-value">002200160093696</div>
+          <button class="copy-btn" id="copyAccountBtn">
+            <i class="fas fa-copy"></i> Copy
+          </button>
+        </div>
+
+        <div class="bank-field">
+          <div class="field-label">
+            <i class="fas fa-user"></i>
+            <span>Account Holder:</span>
+          </div>
+          <div class="field-value">R.M.D.C.Rathnayake</div>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="premium.html" class="btn btn-teal">
+            <i class="fas fa-arrow-left"></i> Go to Premium
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+     
+      <p>Pusthakalaya Website - 2026</p>
+<p>Powered by <a href="https://gorgeous-pegasus-b200d5.netlify.app/">Team Ceylon</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

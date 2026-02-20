@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback & Complaints - Pusthakalaya</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ <link rel="icon" href="https://i.postimg.cc/8PHF4Qp0/cropped-circle-image-3.png" type="image/png">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="https://i.ibb.co/Vp9bGVBT/cropped-circle-image-3.png" alt="Pusthakalaya">
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="premium.html">Premium</a>
+          <a href="request.html">Request PDF</a>
+          <a href="lookup.html">Lookup</a>
+          <a href="payments.html">Payments</a>
+          <a href="feedbacks.html" class="active">Feedback</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="feedback-section">
+      <h2><i class="fas fa-comment-alt"></i> Feedback & Complaints</h2>
+      
+      <div class="success-message" id="feedbackSuccess">
+        <i class="fas fa-check-circle"></i>
+        <h3>Thank You for Your Feedback!</h3>
+        <p>We've received your message and will respond within 24 hours.</p>
+        <p style="margin-top: 1rem; font-weight: 600;">Reference: F5d01j4</p>
+      </div>
+
+      <form class="feedback-form" id="feedbackForm">
+        <div class="form-group">
+          <label for="fbName">Full Name <span style="color: var(--danger);">*</span></label>
+          <input type="text" id="fbName" name="fbName" required placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+          <label for="fbPhone">Phone Number <span style="color: var(--danger);">*</span></label>
+          <input type="tel" id="fbPhone" name="fbPhone" required placeholder="07X XXX XXXX">
+        </div>
+
+        <div class="form-group">
+          <label for="fbEmail">Email Address (Optional)</label>
+          <input type="email" id="fbEmail" name="fbEmail" placeholder="your@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="fbSubject">Subject <span style="color: var(--danger);">*</span></label>
+          <select id="fbSubject" name="fbSubject" required>
+            <option value="">Select a subject</option>
+            <option value="Complaint">Complaint</option>
+            <option value="Feedback">General Feedback</option>
+            <option value="Suggestion">Suggestion</option>
+            <option value="Technical Issue">Technical Issue</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="fbMessage">Message <span style="color: var(--danger);">*</span></label>
+          <textarea id="fbMessage" name="fbMessage" rows="5" required placeholder="Describe your feedback or complaint..."></textarea>
+        </div>
+
+        <div class="admin-rating">
+          <label>Rate Our Admin <span style="color: var(--danger);">*</span></label>
+          <div class="stars" id="adminStars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+        </div>
+
+        <div class="admin-rating">
+          <label>Rate Our Service <span style="color: var(--danger);">*</span></label>
+          <div class="stars" id="serviceStars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-teal btn-block">
+          <i class="fas fa-paper-plane"></i> Submit Feedback
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+  
+      <p>Pusthakalaya Website - 2026</p>
+<p>Powered by <a href="https://gorgeous-pegasus-b200d5.netlify.app/">Team Ceylon</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

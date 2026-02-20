@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Access - Pusthakalaya</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="https://i.postimg.cc/8PHF4Qp0/cropped-circle-image-3.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="https://i.ibb.co/Vp9bGVBT/cropped-circle-image-3.png" alt="Pusthakalaya">
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="premium.html" class="active">Premium</a>
+          <a href="request.html">Request PDF</a>
+          <a href="lookup.html">Lookup</a>
+          <a href="payments.html">Payments</a>
+          <a href="feedbacks.html">Feedback</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="premium-hero">
+      <h1>Get Premium Access</h1>
+      <p>Include a 3-day free trial.</p>
+      <div class="discount-badge">
+        <i class="fas fa-tag"></i> SAVE UP TO 40%
+      </div>
+    </section>
+
+    <section class="pricing" id="planStep">
+      <h2>Step 1: Choose Your Plan</h2>
+      <div class="plans">
+        <div class="plan" data-plan="Monthly">
+          <h3>Monthly</h3>
+          <div class="price">
+            <span class="old">Rs. 799</span>
+            Rs. 729
+          </div>
+          <div class="savings">SAVE 10%</div>
+          <ul>
+            <li><i class="fas fa-check"></i> Unlocked PDFs</li>
+            <li><i class="fas fa-check"></i> 1GB Download Limit</li>
+            <li><i class="fas fa-check"></i> Standard Support</li>
+            <li><i class="fas fa-check"></i> 3-Day Free Trial</li>
+          </ul>
+          <button class="btn btn-teal">Select Plan</button>
+        </div>
+
+        <div class="plan popular selected" data-plan="Yearly">
+          <div class="popular-tag">MOST POPULAR</div>
+          <h3>Yearly</h3>
+          <div class="price">
+            <span class="old">Rs. 2679</span>
+            Rs. 1799
+          </div>
+          <div class="savings">SAVE 40%</div>
+          <ul>
+            <li><i class="fas fa-check"></i> Everything in Monthly</li>
+            <li><i class="fas fa-check"></i> 40% Cheaper</li>
+            <li><i class="fas fa-check"></i> Priority Support</li>
+            <li><i class="fas fa-check"></i> Ad-Free Experience</li>
+          </ul>
+          <button class="btn">Select Plan</button>
+        </div>
+
+        <div class="plan" data-plan="Lifetime">
+          <h3>Lifetime</h3>
+          <div class="price">
+            <span class="old">Rs. 6299</span>
+            Rs. 4299
+          </div>
+          <div class="savings">SAVE 40%</div>
+          <ul>
+            <li><i class="fas fa-check"></i> Permanent Access</li>
+            <li><i class="fas fa-check"></i> All Future Features</li>
+            <li><i class="fas fa-check"></i> VIP Support Forever</li>
+            <li><i class="fas fa-check"></i> Early Access</li>
+          </ul>
+          <button class="btn btn-teal">Select Plan</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="verification hidden" id="formStep">
+      <h2>Step 2: Complete Activation</h2>
+      <p class="subtext">Enter your Premium ID to activate your plan</p>
+      
+      <form id="orderForm">
+        <input type="hidden" id="selectedPlan" name="selectedPlan" value="Yearly">
+        
+        <div class="form-group">
+          <label for="fullName">Full Name <span style="color: var(--danger);">*</span></label>
+          <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+          <label for="phoneNumber">Phone Number <span style="color: var(--danger);">*</span></label>
+          <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="07X XXX XXXX">
+        </div>
+
+        <div class="form-group">
+          <label for="loginId">Premium ID <span style="color: var(--danger);">*</span></label>
+          <input type="text" id="loginId" name="loginId" required placeholder="Enter your Premium ID" maxlength="8">
+          
+          <small>Given by Admin</small>
+        </div>
+
+        <div class="form-group">
+          <label for="transactionId">Special Notes <span style="color: var(--danger);">*</span></label>
+          <input type="text" id="transactionId" name="transactionId" required placeholder="Enter Special Notes">
+        </div>
+
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="terms" name="terms" required>
+            <span>I agree to the terms and refund policy <span style="color: var(--danger);">*</span></span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-teal btn-block">
+          <i class="fas fa-check-circle"></i> Verify & Activate
+        </button>
+      </form>
+    </section>
+
+    <div id="dashboard" class="dashboard">
+      <div class="dashboard-card">
+        <h2><i class="fas fa-check-circle"></i> Activation Successful!</h2>
+        <div class="dashboard-info">
+          <p><strong>Name:</strong> <span id="dashName">-</span></p>
+          <p><strong>Phone:</strong> <span id="dashPhone">-</span></p>
+          <p><strong>Plan:</strong> <span id="dashPlan">-</span></p>
+          <p><strong>Premium ID:</strong> <span id="dashLoginId">-</span></p>
+          <p><strong>Order ID:</strong> <span id="dashOrderId">-</span></p>
+          <p><strong>Start Date:</strong> <span id="dashStartDate">-</span></p>
+          <p><strong>End Date:</strong> <span id="dashEndDate">-</span></p>
+          <p><strong>Status:</strong> <span class="status-active">Active</span></p>
+        </div>
+        
+        <p><strong>Your Activation Command:</strong></p>
+        <code id="activationCommand" class="command-box">/start P616328</code>
+        <button id="copyCommand" class="btn btn-teal">
+          <i class="fas fa-copy"></i> Copy Command
+        </button>
+        
+        <div style="margin-top: 1.5rem;">
+          <a href="https://t.me/dilakshanabutton_bot" class="btn">
+            <i class="fab fa-telegram"></i> Restart Bot
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      
+      <p>Pusthakalaya Website - 2026</p>
+<p>Powered by <a href="https://gorgeous-pegasus-b200d5.netlify.app/">Team Ceylon</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

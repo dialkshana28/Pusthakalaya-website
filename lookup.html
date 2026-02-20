@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lookup Status - Pusthakalaya</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ <link rel="icon" href="https://i.postimg.cc/8PHF4Qp0/cropped-circle-image-3.png" type="image/png">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="https://i.ibb.co/Vp9bGVBT/cropped-circle-image-3.png" alt="Pusthakalaya">
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="Premium.html">Premium</a>
+          <a href="request.html">Request PDF</a>
+          <a href="lookup.html" class="active">Lookup</a>
+          <a href="payments.html">Payments</a>
+          <a href="bank-details.html">Bank Details</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <h2>Check Your <span class="highlight">Status</span></h2>
+      <p>View your subscription details</p>
+    </section>
+
+    <!-- Lookup Form Card -->
+    <div class="bank-details mobile-stacked">
+      <h3 class="section-title">
+        <i class="fas fa-search"></i> Subscription Lookup
+      </h3>
+
+      <form id="lookupForm">
+        <!-- Search Input -->
+        <div class="form-group">
+          <label for="searchInput">
+            <i class="fas fa-keyboard"></i> Phone Number or Order ID
+          </label>
+          <input 
+            type="text" 
+            id="searchInput" 
+            class="form-control" 
+            placeholder="Enter Premium ID or Phone Number"
+            required
+          >
+        </div>
+
+        <!-- Search Type Radio Buttons -->
+        <div class="form-group">
+          <label>
+            <i class="fas fa-list"></i> Search By
+          </label>
+          <div class="bank-field" style="gap: 2rem; background: none; padding: 0; margin: 0.5rem 0;">
+            <label class="field-label" style="min-width: auto; cursor: pointer;">
+              <input type="radio" name="searchType" value="phone" checked>
+              <span>Phone Number</span>
+            </label>
+            <label class="field-label" style="min-width: auto; cursor: pointer;">
+              <input type="radio" name="searchType" value="orderid">
+              <span>Order ID</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Lookup Button (BELOW everything) -->
+        <button type="button" class="btn btn-teal lookup-btn" style="width: 100%; justify-content: center; margin-top: 1rem; padding: 1rem;">
+          <i class="fas fa-search"></i> Look Up
+        </button>
+      </form>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loadingSpinner" class="spinner" style="display: none; text-align: center; margin: 2rem 0;">
+      <p style="color: var(--teal); font-weight: 600;">Searching...</p>
+    </div>
+
+    <!-- Error Message -->
+    <div id="errorMessage" class="error-card" style="display: none;">
+      <p>
+        <i class="fas fa-exclamation-triangle"></i>
+        <span>
+          <strong>No Record Found</strong><br>
+          Please check your phone number or order ID<br>
+          Contact support if you believe this is an error
+        </span>
+      </p>
+    </div>
+
+    <!-- Results Card -->
+    <div id="resultsCard" class="bank-details mobile-stacked" style="display: none;">
+      <h3 class="section-title" style="color: var(--teal);">
+        <i class="fas fa-user-check"></i> Subscription Details
+      </h3>
+      
+      <div class="bank-field">
+        <div class="field-label">
+          <i class="fas fa-user"></i>
+          <span>Name</span>
+        </div>
+        <div class="field-value" id="userName">-</div>
+      </div>
+
+      <div class="bank-field">
+        <div class="field-label">
+          <i class="fas fa-phone"></i>
+          <span>Phone Number</span>
+        </div>
+        <div class="field-value" id="userPhone">-</div>
+      </div>
+
+      <div class="bank-field">
+        <div class="field-label">
+          <i class="fas fa-crown"></i>
+          <span>Plan</span>
+        </div>
+        <div class="field-value" id="userPlan">-</div>
+      </div>
+
+      <div class="bank-field">
+        <div class="field-label">
+          <i class="fas fa-calendar-check"></i>
+          <span>Start Date</span>
+        </div>
+        <div class="field-value" id="startDate">-</div>
+      </div>
+
+      <div class="bank-field">
+        <div class="field-label">
+          <i class="fas fa-calendar-times"></i>
+          <span>End Date</span>
+        </div>
+        <div class="field-value" id="endDate">-</div>
+      </div>
+
+      <div class="bank-field">
+        <div class="field-label">
+          <i class="fas fa-hashtag"></i>
+          <span>Order ID</span>
+        </div>
+        <div class="field-value" id="orderId">-</div>
+      </div>
+
+      <div class="bank-field">
+        <div class="field-label">
+          <i class="fas fa-info-circle"></i>
+          <span>Status</span>
+        </div>
+        <div class="field-value">
+          <span id="statusBadge" class="status-badge" style="background: #d4edda; color: #155724; padding: 0.4rem 1rem; border-radius: 20px; font-weight: bold;">Active</span>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 2rem;">
+        <a href="https://t.me/teamceylon" class="btn btn-teal">
+          <i class="fab fa-telegram"></i> Contact Support
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      
+      <p>Pusthakalaya Website - 2026</p>
+<p>Powered by <a href="https://gorgeous-pegasus-b200d5.netlify.app/">Team Ceylon</a></p>
+    </div>
+  </footer>
+
+  <script src="script2.js"></script>
+</body>
+</html>

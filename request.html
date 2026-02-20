@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request PDF - Pusthakalaya</title>
+ <link rel="icon" href="https://i.postimg.cc/8PHF4Qp0/cropped-circle-image-3.png" type="image/png">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="https://i.ibb.co/Vp9bGVBT/cropped-circle-image-3.png" alt="Pusthakalaya">
+        </a>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="premium.html">Premium</a>
+          <a href="request.html" class="active">Request PDF</a>
+          <a href="lookup.html">Lookup</a>
+          <a href="payments.html">Payments</a>
+          <a href="feedbacks.html">Feedback</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Request a PDF</h1>
+      <p>Can't find what you're looking for? Request it here and we'll find it for you!</p>
+    </section>
+
+    <div class="feedback-form">
+      <div class="success-message" id="requestSuccess">
+        <i class="fas fa-check-circle"></i>
+        <h3>Request Submitted Successfully!</h3>
+        <p>We'll notify you via Telegram within 24-48 hours</p>
+      </div>
+
+      <form class="feedback-form" id="requestForm">
+        <div class="form-group">
+          <label for="reqName">Full Name <span style="color: var(--danger);">*</span></label>
+          <input type="text" id="reqName" name="reqName" required placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+          <label for="reqPhone">Phone Number <span style="color: var(--danger);">*</span></label>
+          <input type="tel" id="reqPhone" name="reqPhone" required placeholder="07X XXX XXXX">
+        </div>
+
+        <div class="form-group">
+          <label for="reqEmail">Email Address (Optional)</label>
+          <input type="email" id="reqEmail" name="reqEmail" placeholder="your@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="reqPdfTitle">PDF/Book Title <span style="color: var(--danger);">*</span></label>
+          <input type="text" id="reqPdfTitle" name="reqPdfTitle" required placeholder="Enter the title you're looking for">
+        </div>
+
+<div class="form-group">
+          <label for="reqCategory">Language <span style="color: var(--danger);">*</span></label>
+          <select id="reqCategory" name="reqCategory" required>
+            <option value="">Select a Language</option>
+            <option value="English">English</option>
+            <option value="Sinhala">Sinhala</option>
+            <option value="Tamil">Tamil</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="reqAuthor">Author Name (Optional)</label>
+          <input type="text" id="reqAuthor" name="reqAuthor" placeholder="Author name (if known)">
+        </div>
+
+        <div class="form-group">
+          <label for="reqCategory">Category <span style="color: var(--danger);">*</span></label>
+          <select id="reqCategory" name="reqCategory" required>
+            <option value="">Select a category</option>
+            <option value="Education">Education</option>
+            <option value="Novel">Novel</option>
+            <option value="Children">Children</option>
+            <option value="Audio Books">Audio Books</option>
+            <option value="Detective">Detective</option>
+            <option value="History">History</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="reqDescription">Additional Details (Optional)</label>
+          <textarea id="reqDescription" name="reqDescription" rows="4" placeholder="Any specific edition, year, or other details?"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-teal btn-block">
+          <i class="fas fa-paper-plane"></i> Submit Request
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      
+      <p>Pusthakalaya Website - 2026</p>
+<p>Powered by <a href="https://gorgeous-pegasus-b200d5.netlify.app/">Team Ceylon</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
